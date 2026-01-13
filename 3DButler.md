@@ -40,7 +40,7 @@ Ordnerstruktur:
 2. Dependencies installieren:
    pip install -r requirements.txt
    aktuelle Python Version (3.10 oder neuer) 
-   .env im Hauptverzeichnis anpassen (db-Pfad, email-Adresse für Mailservice,..)
+   .env im Hauptverzeichnis anpassen (db-Pfad, email-Adresse für Mailservice, upload-folder für kundendateien)
 3. Datenbank initialisieren:
    sqlite3 benötigt 
 4. Server starten:
